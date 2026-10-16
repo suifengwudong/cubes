@@ -1,0 +1,26 @@
+# 构建产物
+[Dd]ebug/
+[Rr]elease/
+[Xx]64/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.idb
+*.exp
+*.lib
+
+# Visual Studio 用户与中间状态
+.vs/
+*.user
+*.aps
+*.suo
+*.sdf
+*.opendb
+*.VC.db
+.vscode/
+
+# 运行时生成的存档
+Cubes/sav/
