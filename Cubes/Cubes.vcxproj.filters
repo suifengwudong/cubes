@@ -15,21 +15,57 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="framework.h">
+    <ClInclude Include="Audio.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="targetver.h">
+    <ClInclude Include="Board.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Resource.h">
+    <ClInclude Include="Config.h">
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="Cubes.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Renderer.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveStore.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Ui.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Audio.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Board.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
     <ClCompile Include="Cubes.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Renderer.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveStore.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Ui.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
@@ -69,12 +105,6 @@
     <Image Include="res\Score.bmp">
       <Filter>资源文件</Filter>
     </Image>
-    <Image Include="res\Minus.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
-    <Image Include="res\Plus.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
     <Image Include="res\Restart.bmp">
       <Filter>资源文件</Filter>
     </Image>
@@ -88,18 +118,6 @@
       <Filter>资源文件</Filter>
     </Image>
     <Image Include="res\Save.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
-    <Image Include="res\Direction_down.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
-    <Image Include="res\Direction_left.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
-    <Image Include="res\Direction_right.bmp">
-      <Filter>资源文件</Filter>
-    </Image>
-    <Image Include="res\Direction_up.bmp">
       <Filter>资源文件</Filter>
     </Image>
     <Image Include="res\Tick.bmp">
@@ -134,16 +152,5 @@
     <Media Include="res\mp3\Effect_L.mp3">
       <Filter>资源文件</Filter>
     </Media>
-  </ItemGroup>
-  <ItemGroup>
-    <Text Include="sav\saving1.txt">
-      <Filter>资源文件</Filter>
-    </Text>
-    <Text Include="sav\saving2.txt">
-      <Filter>资源文件</Filter>
-    </Text>
-    <Text Include="sav\saving3.txt">
-      <Filter>资源文件</Filter>
-    </Text>
   </ItemGroup>
 </Project>

@@ -2,6 +2,7 @@
 [Dd]ebug/
 [Rr]elease/
 [Xx]64/
+[Ww]in32/
 *.exe
 *.obj
 *.pdb
@@ -21,6 +22,3 @@
 *.opendb
 *.VC.db
 .vscode/
-
-# 运行时生成的存档
-Cubes/sav/
